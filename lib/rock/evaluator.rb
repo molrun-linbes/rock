@@ -6,9 +6,9 @@ module Rock
       case expr
       in Op[noun]
         noun
-          .then { evaluate _1 }
-          .then { Reducer.reduce(expr.with(noun: _1)) }
-          .then { evaluate _1 }
+          .then { evaluate it }
+          .then { Reducer.reduce(expr.with(noun: it)) }
+          .then { evaluate it }
       in C[two, three]
         C[evaluate(two), evaluate(three)]
       in A

@@ -1,9 +1,0 @@
-Style/StringLiterals:
-  EnforcedStyle: double_quotes
-
-Style/FrozenStringLiteralComment:
-  EnforcedStyle: never
-
-Style/Documentation:
-  Exclude:
-    - tests/**/*

@@ -1,10 +1,12 @@
-require_relative "structures"
-require_relative "reducer"
-require_relative "evaluator"
+# frozen_string_literal: true
+
+require_relative "rock/version"
+require_relative "rock/structures"
+require_relative "rock/reducer"
+require_relative "rock/evaluator"
 
 # Nock interpreter written in Ruby.
 module Rock
-
   def arr_to_noun(arr)
     head = to_noun(arr.shift)
 

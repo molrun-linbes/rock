@@ -1,10 +1,11 @@
-require "minitest/autorun"
-require_relative "../lib/rock"
+# frozen_string_literal: true
 
-class TestInterpreter < Minitest::Test
+require "test_helper"
+
+class TestEvaluator < Minitest::Test
   include Rock
 
-  def ev(obj) = obj.then { to_noun _1 }.then { Tar[_1] }.then { Evaluator.evaluate _1 }
+  def ev(obj) = obj.then { to_noun it }.then { Tar[it] }.then { Evaluator.evaluate it }
 
   def test_four
     assert_equal A[43], ev([42, 4, 0, 1])

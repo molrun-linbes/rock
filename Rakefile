@@ -1,6 +1,10 @@
-require_relative "lib/rock"
+# frozen_string_literal: true
 
-task :console do
-  include Rock
-  binding.irb
-end
+require "bundler/gem_tasks"
+require "minitest/test_task"
+
+Minitest::TestTask.create
+
+require "standard/rake"
+
+task default: %i[test standard]
